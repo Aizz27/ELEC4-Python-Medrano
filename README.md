@@ -3,7 +3,7 @@
 **Name:** Mark Allen Medrano
 **Section:** IV-BSIT B
 
-**Repository:** https://github.com/Aizz27/Elec4_Python_Program
+**Repository:** https://github.com/Aizz27/https://github.com/Aizz27/ELEC4-Python-Medrano
 
 ## Activities
 
