@@ -1,9 +1,9 @@
-# Elec4_Python_Program (Set 1)
+# ELEC4-Python-Medrano (Set 1)
 
 **Name:** Mark Allen Medrano
 **Section:** IV-BSIT B
 
-**Repository:** https://github.com/Aizz27/https://github.com/Aizz27/ELEC4-Python-Medrano
+**Repository:** https://github.com/Aizz27/ELEC4-Python-Medrano
 
 ## Activities
 
@@ -22,7 +22,7 @@
 **1. Clone the repository** (first time only):
 
     git clone https://github.com/Aizz27/ELEC4-Python-Medrano.git
-    cd Elec4_Python_Program
+    cd ELEC4-Python-Medrano
 
 **2. Switch to the Set 1 branch:**
 
@@ -51,7 +51,7 @@ The `*` should be next to `set-1`. You should also see the folders P1_grade_calc
 
 ## How to run
 
-Open a terminal in the main project folder (Elec4_Python_Program), then run the program you want.
+Open a terminal in the main project folder (ELEC4-Python-Medrano), then run the program you want.
 
 **P1: Student Grade Calculator**
 
@@ -111,10 +111,4 @@ Showing all students and the unique sections:
 
 ### P4: Safe Menu Program
 
-Dividing two numbers, including the divide-by-zero error:
-
-![P4 output 1](screenshots/P4_output1.png)
-
-Getting an item, entering an age, and opening a file that does not exist:
-
-![P4 output 2](screenshots/P4_output2.png)
+Dividing two numbers, including the
