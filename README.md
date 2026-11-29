@@ -21,7 +21,7 @@
 
 **1. Clone the repository** (first time only):
 
-    git clone https://github.com/Aizz27/Elec4_Python_Program.git
+    git clone https://github.com/Aizz27/ELEC4-Python-Medrano.git
     cd Elec4_Python_Program
 
 **2. Switch to the Set 1 branch:**
