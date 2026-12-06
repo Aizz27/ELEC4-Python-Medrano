@@ -46,5 +46,53 @@ def view_students():
         print(f"{number:<4} {name:<20} {section:<12} {grade}")
     print("Total records:", len(students))
 
-add_student()
-view_students()
+def search_student():
+    keyword = input("Enter name to search: ").strip().title()
+    found = False
+    for name, section, grade in read_students():
+        if keyword in name:
+            print(f"Found: {name} | {section} | {grade}")
+            found = True
+    if not found:
+        print("No student found.")
+
+
+def delete_student():
+    name_to_delete = input("Enter the exact name to delete: ").strip().title()
+    students = read_students()
+    remaining = [s for s in students if s[0] != name_to_delete]
+
+    if len(remaining) == len(students):
+        print("Student not found.")
+        return
+
+    with open(FILE_NAME, "w") as file:
+        for name, section, grade in remaining:
+            file.write(f"{name},{section},{grade}\n")
+    print(f"{name_to_delete} was deleted.")
+
+
+def main():
+    while True:
+        print("\n=== Student Information File System ===")
+        print("1. Add student")
+        print("2. View all students")
+        print("3. Search student")
+        print("4. Delete student")
+        print("5. Exit")
+        choice = input("Choose (1-5): ")
+
+        if choice == "1":
+            add_student()
+        elif choice == "2":
+            view_students()
+        elif choice == "3":
+            search_student()
+        elif choice == "4":
+            delete_student()
+        elif choice == "5":
+            print("Goodbye!")
+            break
+        else:
+            print("Invalid choice. Please choose 1 to 5.")
+
