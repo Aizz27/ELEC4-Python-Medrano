@@ -1,1 +1,3 @@
-Mark Allen,IV-BSIT-B,980
+Mark Allen,IV-BSIT B,97.0
+May Anne,IV-BSIT B,99.0
+King Charles,IV-BSIT A,97.0
