@@ -96,3 +96,4 @@ def main():
         else:
             print("Invalid choice. Please choose 1 to 5.")
 
+main()
